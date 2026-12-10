@@ -1,0 +1,5 @@
+mcp[cli]>=1.24,<2
+langchain-mcp-adapters>=0.1.14,<0.3
+langchain-core>=1,<2
+langgraph>=1,<2
+langchain-openai>=1,<2

@@ -22,4 +22,3 @@ class QueryRequest(BaseModel):
 def home(): return FileResponse(ROOT/'static'/'index.html')
 
 
-@app.get()
